@@ -1,0 +1,28 @@
+# Muhit va maxfiy ma'lumotlar
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Docker
+docker/*.log
+
+# Loglar
+*.log
+bot.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
