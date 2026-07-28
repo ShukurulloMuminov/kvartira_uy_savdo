@@ -22,7 +22,7 @@ async def show_help(message: Message) -> None:
         "➕ <b>E'lon berish</b> — o'z mulkingizni bosqichma-bosqich joylashtiring.\n"
         "📄 <b>Mening e'lonlarim</b> — o'z e'lonlaringizni boshqaring.\n"
         "❤️ <b>Saqlanganlar</b> — yoqqan e'lonlarni saqlab qo'ying.\n\n"
-        "Savollar bo'lsa: @support_username"
+        "Savollar bo'lsa: @iamshukurullo"
     )
 
 
